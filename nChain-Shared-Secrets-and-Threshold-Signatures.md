@@ -1,4 +1,4 @@
-声明：github markdown 文件无法支持公式渲染, 请安装插件 MathJax Plugin for Github [Click](https://chrome.google.com/webstore/detail/mathjax-plugin-for-github/ioemnmodlmafdkllaclgeombjnmnbima)即可解决.
+声明：github markdown 文件无法支持公式渲染, 安装插件 MathJax Plugin for Github [Click](https://chrome.google.com/webstore/detail/mathjax-plugin-for-github/ioemnmodlmafdkllaclgeombjnmnbima) 即可解决.
 
 # 一. Introduction
 
@@ -21,11 +21,11 @@
 包括两个算法: 秘密份额生成 和 秘密重构
 
 a. 秘密碎片生成：
- 首先，构造一个 t-1 阶多项式 F, 即 $F = c_{t-1}x^{t-1}$
-
- 其中，S为我们的秘密，p为素数，且S < p
- 取w个不相等的x,带入F(x)中，得到w组(xi,yi),分配给w个人
- 公开p，销毁多项式，每个人负责保密自己的(xi,yi)
+ 首先，构造一个 t-1 阶多项式 F, 即:
+ $F = c_{t-1}x^{t-1} + ... + c_1 x + S \mod p$
+ 其中, S 为我们想要共享的秘密, p为素数, 且 $S \in Z_p$
+ 
+ 取 n 个不相等的 x 值, 如 x = 1, 2, ..., n, 代入 到 F(x) 中, 得到 n 组 $(x_i, y_i)$, $1 \le i \le n$, 分配给 n 个人, 同时公开 p, 销毁多项式，每个人负责保密自己的 $(x_i, y_i)$.
 
 b. 秘密重构
 
