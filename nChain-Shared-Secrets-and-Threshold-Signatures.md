@@ -34,18 +34,39 @@
   当 x=0 时, 可通过 F(0) = S 恢复出 S.
 
 
-5. 椭圆曲线 [Click](http://aeuso.org/includes/files/articles/Vol5_Iss18_2577-2584_An_ElGamal_Encryption_Scheme_of_Pau.pdf)
+5. 椭圆曲线 [Click](http://aeuso.org/includes/files/articles/Vol5_Iss18_2577-2584_An_ElGamal_Encryption_Scheme_of_Pau.pdf) 
 
-  椭圆曲线在密码学中的使用是在1985年由 Neal Koblitz 和 Victor Miller 分别独立提出的, 并在2004年至2005年开始广泛应用.
+椭圆曲线在密码学中的使用是在1985年由 Neal Koblitz 和 Victor Miller 分别独立提出的, 并在2004年至2005年开始广泛应用.
 
-  与已有的方案相比，椭圆曲线密码能够大大缩减所需的密钥长度(实现同等安全强度).
+与已有的方案相比，椭圆曲线密码能够大大缩减所需的密钥长度(实现同等安全强度).
 
 
 # 二. 秘密共享
-1. 联合可验证随机秘密共享
-2. 共享秘密的加法
-3. 共享秘密的乘法
-4. 求一个共享秘密的逆
+2.1 联合可验证随机秘密共享
+2.2 共享秘密的加法
+2.3 共享秘密的乘法
+2.4 求一个共享秘密的逆
 
 # 三. 秘密共享实例
-1. 联合可验证随机秘密共享
+3.1 联合可验证随机秘密共享
+3.2 共享秘密的加法
+3.3 共享秘密的乘法
+3.4 求一个共享秘密的逆
+
+# 四. 门限签名
+4.1 共享密钥生成和验证
+4.2 临时密钥份额生成
+4.3 签名生成
+
+# 五. 门限签名实例
+5.1 共享私钥生成和验证
+5.2 临时密钥份额生成
+5.3 签名生成
+
+# 六. 参考文献
+[1] Pedersen, T. P. "A threshold cryptosystem without a trusted
+party." Workshop on the Theory and Application of Cryptographic
+Techniques. Springer, Berlin, Heidelberg, 1991. [Click](https://link.springer.com/chapter/10.1007/3-540-46416-6_47)
+[2] Gennaro, R, et al. "Robust threshold DSS signatures." International
+Conference on the Theory and Applications of Cryptographic Techniques.
+Springer, Berlin, Heidelberg, 1996. [Click](https://link.springer.com/chapter/10.1007/3-540-46416-6_47)
