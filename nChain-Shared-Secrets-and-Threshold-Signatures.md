@@ -1,3 +1,5 @@
+声明：github markdown 文件无法支持公式渲染, 请安装插件 MathJax Plugin for Github [Click](https://chrome.google.com/webstore/detail/mathjax-plugin-for-github/ioemnmodlmafdkllaclgeombjnmnbima)即可解决.
+
 # 一. Introduction
 
 本文包含以下内容：
