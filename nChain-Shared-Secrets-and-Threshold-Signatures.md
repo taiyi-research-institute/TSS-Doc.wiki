@@ -1,6 +1,6 @@
 声明：github markdown 文件无法支持公式渲染, 安装插件 MathJax Plugin for Github [Click](https://chrome.google.com/webstore/detail/mathjax-plugin-for-github/ioemnmodlmafdkllaclgeombjnmnbima) 即可解决.
 
-# 一. Introduction
+# 一. 介绍
 
 本文包含以下内容：
 1. 介绍如何在 N 个实体间共享秘密，如何实现两个共享秘密的加法和乘法以及求逆；介绍拥有一般数量的参与者的情况，然后，给出一个只有三个参与者的实例。
@@ -20,29 +20,18 @@
 * 算法
 包括两个算法: 秘密份额生成 和 秘密重构
 
-a. 秘密碎片生成：
+  a. 秘密碎片生成：
  首先，构造一个 t-1 阶多项式 F, 即:
  $F = c_{t-1}x^{t-1} + ... + c_1 x + S \mod p$
  其中, S 为我们想要共享的秘密, p为素数, 且 $S \in Z_p$
  
  取 n 个不相等的 x 值, 如 x = 1, 2, ..., n, 代入 到 F(x) 中, 得到 n 组 $(x_i, y_i)$, $1 \le i \le n$, 分配给 n 个人, 同时公开 p, 销毁多项式，每个人负责保密自己的 $(x_i, y_i)$.
 
-b. 秘密重构
+  b. 秘密重构
+给定 t 个点, 可以确定一个唯一的 t-1 阶多项式, 因此，拥有秘密份额的 n 个人中的任意 t 个人就可以恢复出 t-1 阶多项式 F;
 
-当 x=0 时, 可通过 F(0)=S 恢复出 S  将t组(xi,yi)带入下式即可
+当 x=0 时, 可通过 F(0) = S 恢复出 S.
 
-其中，负一次方为该项模p的逆, 将t组(xi,yi)带入即可得到S
-
- **示例**
-    假设我们有 n=4 个人，设定至少 t=3 人才能恢复秘密。
-    秘密 S=2, p=23
-    构造
-
-    取x1=1,x2=2,x3=3,x4=4
-    带入得y1=7,y2=16, y3=6,y4=0
-    利用3组进行恢复(1,7) (3,6) (4,0)
-
-    计算可得到S=2
 
 5. 椭圆曲线 [Click](http://aeuso.org/includes/files/articles/Vol5_Iss18_2577-2584_An_ElGamal_Encryption_Scheme_of_Pau.pdf)
 
