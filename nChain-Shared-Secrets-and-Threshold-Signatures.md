@@ -36,9 +36,9 @@
 
 5. 椭圆曲线 [Click](http://aeuso.org/includes/files/articles/Vol5_Iss18_2577-2584_An_ElGamal_Encryption_Scheme_of_Pau.pdf)
 
-椭圆曲线在密码学中的使用是在1985年由 Neal Koblitz 和 Victor Miller 分别独立提出的, 并在2004年至2005年开始广泛应用.
+  椭圆曲线在密码学中的使用是在1985年由 Neal Koblitz 和 Victor Miller 分别独立提出的, 并在2004年至2005年开始广泛应用.
 
-与已有的方案相比，椭圆曲线密码能够大大缩减所需的密钥长度(实现同等安全强度).
+  与已有的方案相比，椭圆曲线密码能够大大缩减所需的密钥长度(实现同等安全强度).
 
 
 # 二. 秘密共享
