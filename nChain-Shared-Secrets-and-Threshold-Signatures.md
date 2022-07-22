@@ -66,7 +66,7 @@
 # 六. 参考文献
 [1] Pedersen, T. P. "A threshold cryptosystem without a trusted
 party." Workshop on the Theory and Application of Cryptographic
-Techniques. Springer, Berlin, Heidelberg, 1991. [Click](https://link.springer.com/chapter/10.1007/3-540-46416-6_47)
+Techniques. Springer, Berlin, Heidelberg, 1991. [Click](https://link.springer.com/chapter/10.1007/3-540-46416-6_47) \\
 [2] Gennaro, R, et al. "Robust threshold DSS signatures." International
 Conference on the Theory and Applications of Cryptographic Techniques.
 Springer, Berlin, Heidelberg, 1996. [Click](https://link.springer.com/chapter/10.1007/3-540-46416-6_47)
