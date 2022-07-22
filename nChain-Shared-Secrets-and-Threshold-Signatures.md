@@ -43,30 +43,41 @@
 
 # 二. 秘密共享
 2.1 联合可验证随机秘密共享
+
 2.2 共享秘密的加法
+
 2.3 共享秘密的乘法
+
 2.4 求一个共享秘密的逆
 
 # 三. 秘密共享实例
 3.1 联合可验证随机秘密共享
+
 3.2 共享秘密的加法
+
 3.3 共享秘密的乘法
+
 3.4 求一个共享秘密的逆
 
 # 四. 门限签名
 4.1 共享密钥生成和验证
+
 4.2 临时密钥份额生成
+
 4.3 签名生成
 
 # 五. 门限签名实例
 5.1 共享私钥生成和验证
+
 5.2 临时密钥份额生成
+
 5.3 签名生成
 
 # 六. 参考文献
-* [1] Pedersen, T. P. "A threshold cryptosystem without a trusted
+[1] Pedersen, T. P. "A threshold cryptosystem without a trusted
 party." Workshop on the Theory and Application of Cryptographic
 Techniques. Springer, Berlin, Heidelberg, 1991. [Click](https://link.springer.com/chapter/10.1007/3-540-46416-6_47)
-* [2] Gennaro, R, et al. "Robust threshold DSS signatures." International
+
+[2] Gennaro, R, et al. "Robust threshold DSS signatures." International
 Conference on the Theory and Applications of Cryptographic Techniques.
 Springer, Berlin, Heidelberg, 1996. [Click](https://link.springer.com/chapter/10.1007/3-540-46416-6_47)
